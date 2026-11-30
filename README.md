@@ -20,6 +20,7 @@
 | 5 | [Service model અને Master Plan](chapters/05-service-model.md) | પરિણામ વેચવું, AccoTechAI નો Master Plan, ભાવનો નિયમ, 50% નું ગણિત |
 | 6 | [Innovation analysis](chapters/06-innovation-analysis.md) | દરેક પદ્ધતિ કયો નિર્ણય બદલે, વ્યૂહરચના vs પરિણામ, અને દરેક ધારણા માટે નાનો test |
 | 7 | [પહેલા 90 દિવસ](chapters/07-first-90-days.md) | અઠવાડિયે-અઠવાડિયે યોજના, weekly review, શું કાઢવું, અને દિવસ 90 નો નિર્ણય |
+| 8 | [Musk વિશેનાં પુસ્તકો](chapters/08-books-about-musk.md) | Vance, Isaacson, Berger, Higgins, ટીકાત્મક પુસ્તકો, Master Plans અને Musk ની પોતાની ભલામણો; દરેકમાંથી એક પાઠ અને role પ્રમાણે વાંચવાનો ક્રમ |
 | — | [સ્રોત પરિશિષ્ટ](chapters/appendix-sources.md) | Musk વિશેનો દરેક દાવો, તેનો સ્રોત અને વિશ્વસનીયતા |
 
 ## એક લીટીમાં સાર

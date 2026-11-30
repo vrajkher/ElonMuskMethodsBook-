@@ -38,6 +38,24 @@
 | DOGE: ચકાસી શકાય તેવા contract દાવામાં 5% થી ઓછી બચત ખરી | 4 | Politico, 12 Aug 2025 | ઊંચી |
 | DOGE: bird flu અને NNSA કર્મચારીઓને પાછા બોલાવ્યા | 0, 4 | Reuters, 21 Feb 2025; NPR, 19 Feb 2025 | ઊંચી |
 
+## પ્રકરણ 8 નાં પુસ્તકો
+
+| પુસ્તક | લેખક | વર્ષ | પ્રકાર |
+|---|---|---|---|
+| *Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future* | Ashlee Vance | 2015 | Biography, Musk ના સહકારથી |
+| *Elon Musk* | Walter Isaacson | 2023 | Biography, લગભગ બે વર્ષ સાથે રહીને |
+| *Liftoff* | Eric Berger | 2021 | પત્રકાર; SpaceX ના શરૂઆતના કર્મચારીઓ સાથે interviews |
+| *Reentry* | Eric Berger | 2024 | પત્રકાર; *Liftoff* નો બીજો ભાગ (The Space Review, 14 Oct 2024 ની સમીક્ષા) |
+| *Power Play* | Tim Higgins | 2021 | Wall Street Journal ના પત્રકાર |
+| *Insane Mode* | Hamish McKenzie | 2018 | Tesla ના ભૂતપૂર્વ કર્મચારી |
+| *Ludicrous* | Edward Niedermeyer | 2019 | ટીકાત્મક |
+| *Character Limit* | Kate Conger, Ryan Mac | 2024 | પત્રકારો (Twitter) |
+| *Extremely Hardcore* | Zoë Schiffer | 2024 | પત્રકાર (Twitter) |
+| *Breaking Twitter* | Ben Mezrich | 2023 | વાર્તા-શૈલી; ઓછું વિશ્વસનીય તથ્ય માટે |
+| *The Book of Elon* | Eric Jorgenson | 2026 | Musk ના પોતાના શબ્દોનું સંકલન |
+| Tesla Master Plans | Musk / Tesla | 2006, 2016, 2023, 2025 | સત્તાવાર દસ્તાવેજ (tesla.com) |
+| Musk ની ભલામણો | — | — | Farnam Street (fs.blog) અને CNBC (Feb 2017) ના સંકલન |
+
 ## જે આ પુસ્તકનું અનુમાન છે (Musk નું નહીં)
 
 - CA firm નું idiot index (fee ÷ નિર્ણયનો ખર્ચ).
