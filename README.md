@@ -15,6 +15,7 @@ CA/CMA firm automation company કેવી રીતે બનાવવી, Elo
 | 3 | [Team અને integration](chapters/03-team-and-integration.md) | કોને શેના માટે વાપરવું, કામ કેવી રીતે વહેંચવું, બધાને કેવી રીતે જોડવા |
 | 4 | [Methodology અને સાવચેતી](chapters/04-methodology.md) | 5-step algorithm, idiot index, સૂચનો, અને શું ન લેવું |
 | 5 | [Service model](chapters/05-service-model.md) | Service કેવી રીતે બનાવવી, વેચવી અને માપવી |
+| 6 | [Innovation analysis](chapters/06-innovation-analysis.md) | દરેક પદ્ધતિ કયો નિર્ણય બદલે, Musk ના દાખલામાં વ્યૂહરચના vs પરિણામ, અને દરેક ધારણા માટે નાનો test |
 
 ## એક લીટીમાં સાર
 
