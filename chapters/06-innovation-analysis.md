@@ -12,7 +12,7 @@
 6. **વ્યૂહરચના vs પરિણામ:** શું ધાર્યું હતું અને ખરેખર શું થયું.
 7. **નાનો test:** અને કયું પરિણામ નિર્ણય બદલશે.
 
-> નોંધ: Musk ના દાખલા જાહેર સ્રોતો પરથી છે (અંતે યાદી). CA firm પર તેનો ઉપયોગ આ પુસ્તકનું વિશ્લેષણ છે, તેમની સલાહ નહીં.
+> નોંધ: Musk ના દાખલા જાહેર સ્રોતો પરથી છે (અંતે યાદી અને [સ્રોત પરિશિષ્ટ](appendix-sources.md)). CA firm અને AccoTechAI પર તેનો ઉપયોગ આ પુસ્તકનું વિશ્લેષણ છે, તેમની સલાહ નહીં.
 
 ## એક નજરમાં
 
@@ -89,9 +89,9 @@ Service ને લોકપ્રિયતા પરથી નહીં, **ખ�
 
 Tesla એ Model 3 માટે ભારે automated line બનાવી અને 2017 ના અંત સુધીમાં અઠવાડિયે 5,000 car નું લક્ષ્ય રાખ્યું. Line અટકતી રહી. 13 April 2018 એ Musk એ લખ્યું: *"Excessive automation at Tesla was a mistake. To be precise, my mistake. Humans are underrated."*
 
-ત્યાર પછી robots કાઢ્યા, અને જે step જરૂરી જ નહોતાં તે પણ કાઢ્યાં. Isaacson (2023) એક દાખલો આપે છે: battery pack પર fiberglass mat મૂકતો robot અટકતો હતો; પૂછતાં ખબર પડી કે mat ની ખરેખર જરૂર જ નહોતી. Fremont parking lot માં tent માં એક સાદી નવી assembly line (GA4) ઊભી થઈ. Tesla ના Q2 2018 production update (2 July 2018) પ્રમાણે June ના છેલ્લા અઠવાડિયે લગભગ 5,000 Model 3 બન્યાં.
+ત્યાર પછી robots કાઢ્યા, અને જે step જરૂરી જ નહોતાં તે પણ કાઢ્યાં. Musk એ પોતે (CBS interview અને earnings call માં) એક દાખલો આપ્યો: battery pack પર fiberglass mat મૂકતો robot, જેને તેમણે "fluffer bot" કહ્યો. Robot ને fluff ઉપાડવામાં તકલીફ પડતી હતી. તપાસતાં mat નો આખો step જ બિનજરૂરી નીકળ્યો અને કાઢી નખાયો (Isaacson, 2023 માં પણ વર્ણન). Fremont parking lot માં tent માં એક સાદી નવી assembly line (GA4) ઊભી થઈ. Tesla ના Q2 2018 production update (2 July 2018) પ્રમાણે June ના છેલ્લા અઠવાડિયે લગભગ 5,000 Model 3 બન્યાં.
 
-2021 માં Musk એ 5-step algorithm જાહેરમાં સમજાવી ત્યારે કહ્યું કે તેમણે આ step ઘણી વાર ઊંધા ક્રમમાં કર્યાં છે, અને Model 3 તેનો દાખલો હતો.
+2021 માં Musk એ 5-step algorithm જાહેરમાં સમજાવી ત્યારે કહ્યું: "I've personally made the mistake of going backwards on all five steps multiple times", અને Model 3 નો દાખલો આપ્યો: પહેલાં automate, પછી ઝડપ, પછી સરળ, અને છેલ્લે કાઢવું.
 
 **Constraint પર કેમ કામ કર્યું:** Bottleneck production rate હતો. જે step જરૂરી જ ન હોય તેને automate કરવાથી ફક્ત નવા અટકવાના મુદ્દા વધે છે. પહેલાં કાઢવાથી line ટૂંકી થઈ, અને પછી જે બચ્યું તે ઝડપી કરી શકાયું.
 
@@ -233,6 +233,7 @@ Starship નો સાચો પાઠ: **નિષ્ફળતા test article 
 |---|---|
 | **વ્યૂહરચના** | ઝડપી prototype થી landing શીખવું; Musk એ 2021 માં જ orbital પ્રયત્નની વાત કરી હતી. |
 | **પરિણામ** | Landing પાંચ મહિનામાં, પાંચમા પ્રયત્ને શીખાયું. પણ પહેલી પૂરી stack ની ઉડાન 20 April 2023 એ થઈ અને તે પણ નિષ્ફળ ગઈ. |
+| **પછીનું પરિણામ** | Iteration ચાલુ રહ્યું: 13 October 2024 એ (Flight 5) Super Heavy booster ને launch tower ના "chopsticks" arms એ હવામાં પકડ્યું. એટલે પદ્ધતિ કામ કરી, પણ મૂળ તારીખો કરતાં ઘણી મોડી. |
 | **શીખ** | Component સ્તરે iteration ઝડપી શીખવે છે. આખી system ની તારીખ માટે તે વચન નથી. Client ને તારીખ iteration ની ઝડપ પરથી નહીં, golden set ના પરિણામ પરથી આપો. |
 
 ### નાનો test (4 અઠવાડિયાં)
@@ -330,8 +331,13 @@ Starship નો સાચો પાઠ: **નિષ્ફળતા test article 
 - Elon Musk, X/Twitter post, 13 April 2018 — "Excessive automation at Tesla was a mistake." Bloomberg અને LA Times માં નોંધાયેલું.
 - Tesla, Q2 2018 vehicle production and deliveries update, 2 July 2018.
 - Walter Isaacson, *Elon Musk*, Simon & Schuster, 2023 — Model 3 production અને 5-step algorithm.
-- Everyday Astronaut, Starbase tour with Elon Musk, Aug 2021 — 5-step algorithm.
+- Everyday Astronaut, Starbase tour with Elon Musk, Aug 2021 — 5-step algorithm અને "going backwards on all five steps" નું વિધાન.
+- Space.com, "SpaceX catches giant Starship booster with 'Chopsticks' on historic Flight 5", Oct 2024.
 - "SpaceX reusable launch system development program", Wikipedia — "factor of 100" નું વિધાન અને reuse ની તારીખો.
 - Michael Sheetz, "SpaceX raises prices for launches and Starlink due to inflation", *CNBC*, 23 March 2022.
 - Elon Musk, "The Secret Tesla Motors Master Plan (just between you and me)", Tesla blog, 2 Aug 2006.
 - "The Roadster Points the Way for Tesla Motors", *NYT DealBook*, 23 March 2009.
+
+## આગળ
+
+આ tests ને પહેલા 90 દિવસના કામમાં કેવી રીતે ગોઠવવા તે [પ્રકરણ 7](07-first-90-days.md) માં છે.

@@ -1,0 +1,48 @@
+# પરિશિષ્ટ: Musk વિશેના દાવા અને તેના સ્રોત
+
+આ પુસ્તકમાં Musk વિશેના દરેક તથ્યનો સ્રોત અહીં છે. **વિશ્વસનીયતા:**
+
+- **ઊંચી:** Musk નું પોતાનું જાહેર લખાણ/interview, કંપનીનો સત્તાવાર દસ્તાવેજ, સરકારી report, અથવા મોટી સમાચાર સંસ્થાનો સીધો અહેવાલ.
+- **મધ્યમ:** biography અથવા ઘણી જગ્યાએ ટાંકેલું, પણ મૂળ recording અહીં ચકાસ્યું નથી.
+
+છેલ્લી ચકાસણી: November 2026.
+
+| દાવો | પ્રકરણ | સ્રોત | વિશ્વસનીયતા |
+|---|---|---|---|
+| Rocket નો કાચો માલ સામાન્ય launch ભાવનો ~2% | 0, 1, 6 | Chris Anderson, "Elon Musk's Mission to Mars", *Wired*, Oct 2012 | ઊંચી |
+| Battery: $600/kWh સામે કાચો માલ ~$80/kWh | 0, 1 | Musk ના interviews (ઘણી જગ્યાએ ટાંકેલું, દા.ત. Kevin Rose સાથે, 2012) | મધ્યમ |
+| Falcon 1: પહેલાં ત્રણ launch નિષ્ફળ, ચોથું 28 Sept 2008 એ સફળ | 1, 6 | SpaceX launch record; Ashlee Vance, *Elon Musk* (2015) | ઊંચી |
+| NASA cargo contract (Dec 2008) | 1, 6 | NASA CRS contract announcement | ઊંચી |
+| 5-step algorithm, requirement સાથે માણસનું નામ, 10% પાછું ઉમેરવાનો નિયમ | 3, 4 | Everyday Astronaut, Starbase tour, Aug 2021; Walter Isaacson, *Elon Musk* (2023) | ઊંચી |
+| "I've personally made the mistake of going backwards on all five steps multiple times" | 4, 6 | Everyday Astronaut, Aug 2021 | ઊંચી |
+| "The best part is no part" | 2 | Everyday Astronaut, Aug 2021 | મધ્યમ |
+| Idiot index = ભાગનો ખર્ચ ÷ કાચા માલનો ખર્ચ | 4 | Isaacson (2023) | ઊંચી |
+| "Excessive automation at Tesla was a mistake... Humans are underrated." (13 April 2018) | 4, 6 | Musk નું X/Twitter post; Bloomberg, LA Times, 13–17 April 2018 | ઊંચી |
+| "Fluffer bot": battery pack પર fiberglass mat, step કાઢી નખાયો | 6 | Musk, CBS interview અને earnings call (2018); Isaacson (2023) | મધ્યમ |
+| Model 3: 24/7 production; June 2018 ના અંતે ~5,000/અઠવાડિયું; tent માં GA4 | 6, 7 | Bloomberg, 17 April 2018; Tesla Q2 2018 production update, 2 July 2018 | ઊંચી |
+| Hiring: "evidence of exceptional ability"; "most difficult problems you worked on" સવાલ | 3 | Musk ના interviews (ઘણી જગ્યાએ ટાંકેલું, દા.ત. New York Post, Aug 2024) | મધ્યમ |
+| Tesla નો April 2018 નો productivity email (meetings, walk out, shortest path, acronyms, મૂર્ખ નિયમ બદલવો) | 3 | Email નો જાહેર થયેલો પાઠ; ઘણી સમાચાર સંસ્થાઓએ છાપ્યો | મધ્યમ |
+| "Nobody ever changed the world on 40 hours a week" (2018) | 4 | Musk નું X/Twitter post, Nov 2018 | મધ્યમ |
+| Reuse: લાંબા ગાળે "probably in excess of a factor of 100" ઘટાડો | 6 | Musk નાં વિધાનો; Wikipedia: "SpaceX reusable launch system development program" | મધ્યમ |
+| Falcon 9: પહેલું landing 21 Dec 2015; પહેલું reflight 30 March 2017 | 6 | SpaceX mission records | ઊંચી |
+| Falcon 9 ભાવ $62M થી $67M (March 2022) | 6 | CNBC, 23 March 2022; Space.com | ઊંચી |
+| Starship SN8–SN15 ની તારીખો અને પરિણામ (Dec 2020 – May 2021) | 6 | SpaceX webcasts અને સમાચાર અહેવાલ | ઊંચી |
+| પહેલી integrated Starship flight, 20 April 2023, નિષ્ફળ | 6 | SpaceX; સમાચાર અહેવાલ | ઊંચી |
+| Super Heavy booster tower એ પકડ્યું, 13 Oct 2024 (Flight 5) | 6 | Space.com, Oct 2024 | ઊંચી |
+| Tesla Master Plan (Aug 2006) | 0, 5, 6 | Elon Musk, "The Secret Tesla Motors Master Plan (just between you and me)", Tesla blog | ઊંચી |
+| Roadster base ભાવ $109,000 (2009); પહેલાંના orders પર ભાવ વધારો | 5, 6 | *NYT DealBook*, 23 March 2009; Tesla owner forums ના સમકાલીન અહેવાલ | ઊંચી / મધ્યમ |
+| 4680: 2020 માં 1.3M Model Y નો દાવો; 2023 માં ~50,000 vehicles/વર્ષ જેટલું output | 2 | Reuters, 10 March 2023 | ઊંચી |
+| Twitter staff ~7,500 થી ~1,500 | 3 | Musk નું BBC interview, April 2023; Forbes, Feb 2025 | ઊંચી |
+| Twitter revenue માં "massive drop" (Nov 2022) | 3 | Musk નું post; Reuters, 4 Nov 2022 | ઊંચી |
+| DOGE: $2 trillion નું લક્ષ્ય; website પર ~$215B; GAO ને વિશ્વસનીયતાની ખામી મળી | 0, 4 | GAO report GAO-26-108615 (Aug 2026); CNN, CNBC, 6 Aug 2026 | ઊંચી |
+| DOGE: ચકાસી શકાય તેવા contract દાવામાં 5% થી ઓછી બચત ખરી | 4 | Politico, 12 Aug 2025 | ઊંચી |
+| DOGE: bird flu અને NNSA કર્મચારીઓને પાછા બોલાવ્યા | 0, 4 | Reuters, 21 Feb 2025; NPR, 19 Feb 2025 | ઊંચી |
+
+## જે આ પુસ્તકનું અનુમાન છે (Musk નું નહીં)
+
+- CA firm નું idiot index (fee ÷ નિર્ણયનો ખર્ચ).
+- AccoTechAI નું mission વાક્ય અને Master Plan.
+- "Musk ની જેમ પૂછવાના સવાલ" નું CA firm પર લાગુ કરેલું રૂપ.
+- 90 દિવસની યોજના, test ની સીમાઓ (62.5%, 75%, 80% files, વગેરે).
+- "Reverse engineering" શબ્દ.
+- ICAI ના નિયમો વિશેની સાવચેતી: સામાન્ય માર્ગદર્શન છે, કાનૂની સલાહ નહીં.

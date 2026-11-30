@@ -1,24 +1,29 @@
 # Elon Musk Methods Book
 
-CA/CMA firm automation company કેવી રીતે બનાવવી, Elon Musk ની જાણીતી પદ્ધતિઓ (first principles, reverse engineering, 5-step algorithm) વાપરીને.
+**જો Elon Musk એક CA/CMA firm અને AccoTechAI ચલાવે તો?**
 
-**ધ્યેય:** CA અને CMA firms ને તેમનું કામ 50% ભાવે, 50% ખર્ચે અને અડધા સમયમાં આપવું. આ માટે CA/CMA, AI engineer, software engineer અને AI agents ને એક system માં જોડવા.
+આ પુસ્તક Elon Musk ની જાહેર રીતે documented પદ્ધતિઓ (first principles, idiot index, 5-step algorithm, reuse, ઝડપી iteration, Master Plan) ને એક CA/CMA firm અને તેની technology કંપની AccoTechAI પર લાગુ કરે છે.
 
-> નોંધ: આ પુસ્તક Elon Musk ની જાહેર રીતે જાણીતી કાર્યપદ્ધતિઓને CA firm automation પર લાગુ કરે છે. આ તેમના પોતાના શબ્દો કે સલાહ નથી.
+**Mission:** દરેક ભારતીય business નું compliance અડધા ભાવે, અડધા સમયમાં, CA ની sign સાથે. આ માટે CA/CMA, AI engineer, software engineer અને AI agents ને એક system માં જોડવા.
+
+> **નોંધ:** આ એક વિચાર-પ્રયોગ છે. Musk એ CA firm વિશે કશું કહ્યું નથી, અને તેમનો કે તેમની કોઈ કંપનીનો આ પુસ્તક કે AccoTechAI સાથે કોઈ સંબંધ નથી. Musk વિશેનું દરેક તથ્ય [સ્રોત પરિશિષ્ટ](chapters/appendix-sources.md) માં સ્રોત સાથે છે; બાકીનું આ પુસ્તકનું અનુમાન છે અને તેમ લખ્યું છે. પુસ્તક Musk ની પદ્ધતિઓનાં સફળ અને નિષ્ફળ બંને પરિણામ બતાવે છે.
 
 ## પ્રકરણો
 
 | # | પ્રકરણ | શું શીખશો |
 |---|---|---|
-| 1 | [First principles અને reverse engineering](chapters/01-first-principles.md) | CA નું કામ ખરેખર શું છે, અને output થી પાછળ ચાલીને module કેવી રીતે શોધવા |
-| 2 | [Architecture](chapters/02-architecture.md) | ચાર layer, ત્રણ contract, અને કામ system માં કેવી રીતે ફરે |
-| 3 | [Team અને integration](chapters/03-team-and-integration.md) | કોને શેના માટે વાપરવું, કામ કેવી રીતે વહેંચવું, બધાને કેવી રીતે જોડવા |
-| 4 | [Methodology અને સાવચેતી](chapters/04-methodology.md) | 5-step algorithm, idiot index, સૂચનો, અને શું ન લેવું |
-| 5 | [Service model](chapters/05-service-model.md) | Service કેવી રીતે બનાવવી, વેચવી અને માપવી |
-| 6 | [Innovation analysis](chapters/06-innovation-analysis.md) | દરેક પદ્ધતિ કયો નિર્ણય બદલે, Musk ના દાખલામાં વ્યૂહરચના vs પરિણામ, અને દરેક ધારણા માટે નાનો test |
+| 0 | [જો Musk ચલાવે તો](chapters/00-if-musk-ran-it.md) | Mission, બે કંપનીનું માળખું (firm + AccoTechAI), પદ્ધતિઓનો નકશો, અને શું નકલ ન કરવું |
+| 1 | [First principles અને reverse engineering](chapters/01-first-principles.md) | Rocket અને battery ના દાખલા; CA નું કામ ખરેખર શેનું બનેલું છે; output થી પાછળ ચાલીને module શોધવા |
+| 2 | [Architecture](chapters/02-architecture.md) | ચાર layer, ત્રણ contract, "the best part is no part", અને શું જાતે બનાવવું / શું ખરીદવું |
+| 3 | [Team અને integration](chapters/03-team-and-integration.md) | Musk ની hiring રીત, 2018 ના email ના communication નિયમ, pods, અને Twitter નો પાઠ |
+| 4 | [Methodology અને સાવચેતી](chapters/04-methodology.md) | 5-step algorithm (10% નિયમ સાથે), idiot index, અને DOGE નો પાઠ |
+| 5 | [Service model અને Master Plan](chapters/05-service-model.md) | પરિણામ વેચવું, AccoTechAI નો Master Plan, ભાવનો નિયમ, 50% નું ગણિત |
+| 6 | [Innovation analysis](chapters/06-innovation-analysis.md) | દરેક પદ્ધતિ કયો નિર્ણય બદલે, વ્યૂહરચના vs પરિણામ, અને દરેક ધારણા માટે નાનો test |
+| 7 | [પહેલા 90 દિવસ](chapters/07-first-90-days.md) | અઠવાડિયે-અઠવાડિયે યોજના, weekly review, શું કાઢવું, અને દિવસ 90 નો નિર્ણય |
+| — | [સ્રોત પરિશિષ્ટ](chapters/appendix-sources.md) | Musk વિશેનો દરેક દાવો, તેનો સ્રોત અને વિશ્વસનીયતા |
 
 ## એક લીટીમાં સાર
 
 **Data આવે → નિયમ લાગે → શંકાવાળી entry પર માણસ નિર્ણય લે → sign થયેલું output.**
 
-આ ચાર ભાગ માટે ચાર મશીન બનાવો. બાકીનું બધું આદત છે, એ કાઢી નાખો.
+આ ચાર ભાગ માટે ચાર મશીન બનાવો. બાકીનું બધું આદત છે: પહેલાં માપો, પછી કાઢો, અને છેલ્લે automate કરો.
