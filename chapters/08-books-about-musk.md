@@ -9,7 +9,7 @@
 ### *Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future* — Ashlee Vance (2015)
 
 - **શું છે:** Musk નું પહેલું મોટું biography. Zip2, PayPal, SpaceX અને Tesla ની શરૂઆત, અને 2008 નું વર્ષ જ્યારે SpaceX અને Tesla બંને નાદારીની નજીક હતી.
-- **પાઠ:** 2008 માં બંને કંપનીઓ એક સાથે બચી: Falcon 1 નું ચોથું launch સફળ થયું અને December માં NASA નો cargo contract મળ્યો. **એક સાથે બે કંપની ચલાવતાં રોકડ સૌથી મોટું જોખમ છે.** AccoTechAI માટે: CA firm ને નફાકારક રાખો, જેથી તે AccoTechAI માટે રોકડનો આધાર બને; બંનેને એક સાથે નુકસાનમાં ન ચલાવો.
+- **પાઠ:** 2008 માં બંને કંપનીઓ એક સાથે બચી: Falcon 1 નું ચોથું launch સફળ થયું અને December માં NASA નો cargo contract મળ્યો. **મોટા પ્રયોગ વખતે રોકડ સૌથી મોટું જોખમ છે.** AccoTechAI પાસે પૈસા કમાતી CA firm નથી, એટલે: ઓછામાં ઓછા 12 મહિનાની રોકડ રાખો, design partners પાસેથી શરૂઆતથી થોડા પણ પૈસા લો, અને unit economics સાબિત થાય તે પહેલાં ખર્ચ ન વધારો.
 - **પુસ્તકમાં:** [પ્રકરણ 0](00-if-musk-ran-it.md), [પ્રકરણ 5](05-service-model.md).
 
 ### *Elon Musk* — Walter Isaacson (2023)

@@ -23,7 +23,7 @@
 
 ### અઠવાડિયું 1–2: Test 1, ખર્ચનું વિભાજન
 
-- 5 firms (પોતાની સહિત) માં 20 GST 2B reconciliation, stopwatch સાથે.
+- 5 firms (design partners) માં 20 GST 2B reconciliation, stopwatch સાથે. AccoTechAI નો CA firm ની બાજુમાં બેસીને માપે.
 - દરેક મિનિટ: "હાથનું" કે "નિર્ણય". ₹ માં.
 - **નિર્ણય (પહેલેથી લખેલો):** M ≥ 75% → આગળ. 62.5–75% → ભાવ લક્ષ્ય બદલો. < 62.5% → TDS પર test. ([પ્રકરણ 6](06-innovation-analysis.md))
 
@@ -42,9 +42,9 @@
 - દર અઠવાડિયે એક release, પહેલાં golden set પર (Test 4).
 - CA નો દરેક સુધારો નવો test case.
 
-### અઠવાડિયું 9–10: પોતાની firm પર live
+### અઠવાડિયું 9–10: Design partners પર live
 
-- Golden set પર 2 અઠવાડિયાં સતત કોઈ material ભૂલ નહીં → પોતાની firm ના ચાલુ કામ પર live, CA ની sign સાથે.
+- Golden set પર 2 અઠવાડિયાં સતત કોઈ material ભૂલ નહીં → design partner firms ના ચાલુ કામ પર live, તેમના CA ની sign સાથે.
 - Scoreboard હવે સાચા આંકડા બતાવે.
 
 ### અઠવાડિયું 11–13: બીજી firms (Test 3)

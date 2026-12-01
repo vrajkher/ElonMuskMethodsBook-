@@ -1,6 +1,6 @@
-# પ્રકરણ 0: જો Elon Musk CA/CMA firm અને AccoTechAI ચલાવે તો
+# પ્રકરણ 0: જો Elon Musk AccoTechAI ચલાવે તો
 
-આ પુસ્તક એક **વિચાર-પ્રયોગ** છે: Elon Musk એ SpaceX, Tesla અને બીજી કંપનીઓમાં જે પદ્ધતિઓ જાહેરમાં વાપરી છે, તે જો એક CA/CMA firm અને તેની technology કંપની AccoTechAI પર લાગુ કરીએ તો શું થાય?
+આ પુસ્તક એક **વિચાર-પ્રયોગ** છે: Elon Musk એ SpaceX, Tesla અને બીજી કંપનીઓમાં જે પદ્ધતિઓ જાહેરમાં વાપરી છે, તે જો AccoTechAI પર લાગુ કરીએ તો શું થાય? AccoTechAI એક technology કંપની છે જે CA/CMA firms ને તેમનું કામ અડધા ખર્ચે અને અડધા સમયમાં કરી આપે.
 
 > **નિયમ:** આ પુસ્તકમાં Musk ના નામે જે કંઈ લખ્યું છે તે કાં તો તેમના જાહેર નિવેદન કે documented કામ પર આધારિત છે (સ્રોત સાથે), અથવા સ્પષ્ટ રીતે "આ પુસ્તકનું અનુમાન" તરીકે લખ્યું છે. Musk એ CA firm વિશે કશું કહ્યું નથી. તેમના મોંમાં શબ્દો મૂકવામાં આવ્યા નથી. Musk કે તેમની કોઈ કંપનીનો આ પુસ્તક કે AccoTechAI સાથે કોઈ સંબંધ નથી.
 
@@ -14,16 +14,23 @@ AccoTechAI માટે આ પુસ્તકનો પ્રસ્તાવ:
 
 દરેક નિર્ણય આ વાક્ય સામે તપાસો. જે કામ ભાવ, સમય કે CA ની sign ની વિશ્વસનીયતામાં ફાળો ન આપે તે mission નું કામ નથી.
 
-## બે કંપની, એક system
+## એક જ કંપની: AccoTechAI
 
-Musk ની કંપનીઓ એકબીજાની ગ્રાહક છે: Starlink ના satellites SpaceX ના rocket પર જાય છે, અને એ launch ની volume Falcon 9 ના reuse ને નફાકારક બનાવે છે. એ જ માળખું અહીં:
+AccoTechAI ની પોતાની CA/CMA firm **નથી**. તે CA firms ને વેચે છે.
 
-| કંપની | કામ | Musk નો સમાંતર દાખલો |
-|---|---|---|
-| **CA/CMA firm** | Sign, જવાબદારી, client relationship. AccoTechAI નો પહેલો અને સૌથી મોટો ગ્રાહક. | Starlink: SpaceX ની પોતાની માંગ |
-| **AccoTechAI** | Platform: intake, rules engine, AI agents, review console. બીજી CA firms ને પણ વેચાય. | SpaceX: platform જે બીજાઓને પણ launch વેચે |
+| કોણ | કામ |
+|---|---|
+| **AccoTechAI** | Platform (intake, rules engine, AI agents, review console) અને તેને ચલાવતી ટીમ: CA/CMA (કર્મચારી તરીકે), AI engineers, software engineers. Firm નું કામ તૈયાર કરી, તપાસીને પાછું આપે. |
+| **ગ્રાહક CA/CMA firm** | Client relationship, અંતિમ તપાસ, **sign અને કાયદાકીય જવાબદારી**. |
 
-**કાયદાની સાવચેતી:** ભારતમાં CA firm ની માલિકી અને નફાની વહેંચણી પર ICAI ના નિયમો લાગુ પડે છે. Non-CA (ભલે Musk હોય!) CA firm માં partner ન બની શકે, અને firm નો નફો non-member સાથે વહેંચવા પર પ્રતિબંધ છે. એટલે બંને કંપની કાયદેસર રીતે અલગ રાખો: firm CA ની માલિકીની, AccoTechAI એક અલગ technology કંપની જે firm ને service વેચે. ચોક્કસ માળખું નક્કી કરતાં પહેલાં ICAI ના વર્તમાન નિયમો અને professional સલાહ લો.
+**Starlink નો પાઠ, પોતાની firm વગર:** Musk ની કંપનીઓ એકબીજાની ગ્રાહક છે: Starlink ના satellites SpaceX ના rocket પર જાય છે, અને એ volume Falcon 9 ના reuse ને નફાકારક બનાવે છે. AccoTechAI પાસે પોતાની firm નથી, એટલે શરૂઆતની volume **3–5 design partner firms** પાસેથી આવે: તેઓ શરૂઆતથી data અને feedback આપે, અને બદલામાં ઓછો ભાવ અને product પર પ્રભાવ મેળવે. તેઓ AccoTechAI નું Starlink છે.
+
+**કાયદાની સાવચેતી:** AccoTechAI CA firm નથી. એટલે:
+
+- તે audit કે attest નું કામ કે sign ન કરી શકે, અને પોતાને "CA firm" કે "CA services" તરીકે રજૂ ન કરી શકે.
+- AccoTechAI માં કામ કરતા CA કર્મચારી તરીકે કામ કરે છે, practice માં નહીં. ICAI ના members in employment ના નિયમ લાગુ પડે.
+- ગ્રાહક firm નું કામ બહાર મોકલવા (outsourcing) અને client data ની ગુપ્તતા અંગે ICAI ના નિયમ અને Code of Ethics ગ્રાહક firm ને લાગુ પડે છે. Service કરારમાં ગુપ્તતા અને જવાબદારી સ્પષ્ટ લખો.
+- ચોક્કસ માળખું નક્કી કરતાં પહેલાં ICAI ના વર્તમાન નિયમો અને કાનૂની સલાહ લો.
 
 ## Musk ની પદ્ધતિઓ અને આ પુસ્તકમાં તેનું સ્થાન
 

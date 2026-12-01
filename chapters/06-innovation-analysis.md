@@ -159,7 +159,7 @@ Rocket દરેક launch પછી ફેંકી દેવાતું. એ�
 - એક standard ledger schema (પ્રકરણ 2). Client નો data intake માં schema માં બદલાય; schema ક્યારેય client પ્રમાણે ન બદલાય.
 - Custom કામ "ના", અથવા અલગ setup fee સાથે.
 - **Market:** શરૂઆતમાં એવો segment પસંદ કરો જેના input સરખા હોય (જેમ કે ફક્ત Tally Prime વાપરતી firms).
-- **પોતાની volume:** "પહેલા પોતે client બનો" (પ્રકરણ 4) એ જ આપણું Starlink છે. પોતાનું કામ queue ને ભરેલી રાખે.
+- **શરૂઆતની volume:** AccoTechAI ની પોતાની firm નથી, એટલે 3–5 design partner firms (પ્રકરણ 0, 4) આપણું Starlink છે. તેમનું કામ queue ને ભરેલી રાખે.
 
 ### અપેક્ષિત અસર
 

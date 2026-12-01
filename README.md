@@ -1,8 +1,8 @@
 # Elon Musk Methods Book
 
-**જો Elon Musk એક CA/CMA firm અને AccoTechAI ચલાવે તો?**
+**જો Elon Musk AccoTechAI ચલાવે તો?**
 
-આ પુસ્તક Elon Musk ની જાહેર રીતે documented પદ્ધતિઓ (first principles, idiot index, 5-step algorithm, reuse, ઝડપી iteration, Master Plan) ને એક CA/CMA firm અને તેની technology કંપની AccoTechAI પર લાગુ કરે છે.
+આ પુસ્તક Elon Musk ની જાહેર રીતે documented પદ્ધતિઓ (first principles, idiot index, 5-step algorithm, reuse, ઝડપી iteration, Master Plan) ને AccoTechAI પર લાગુ કરે છે: એક technology કંપની જે CA/CMA firms ને તેમનું કામ અડધા ખર્ચે અને અડધા સમયમાં કરી આપે. AccoTechAI પોતે CA firm નથી; sign હંમેશાં ગ્રાહક firm નો CA કરે છે.
 
 **Mission:** દરેક ભારતીય business નું compliance અડધા ભાવે, અડધા સમયમાં, CA ની sign સાથે. આ માટે CA/CMA, AI engineer, software engineer અને AI agents ને એક system માં જોડવા.
 
@@ -12,7 +12,7 @@
 
 | # | પ્રકરણ | શું શીખશો |
 |---|---|---|
-| 0 | [જો Musk ચલાવે તો](chapters/00-if-musk-ran-it.md) | Mission, બે કંપનીનું માળખું (firm + AccoTechAI), પદ્ધતિઓનો નકશો, અને શું નકલ ન કરવું |
+| 0 | [જો Musk ચલાવે તો](chapters/00-if-musk-ran-it.md) | Mission, AccoTechAI નું માળખું (ગ્રાહક CA firms અને design partners), પદ્ધતિઓનો નકશો, અને શું નકલ ન કરવું |
 | 1 | [First principles અને reverse engineering](chapters/01-first-principles.md) | Rocket અને battery ના દાખલા; CA નું કામ ખરેખર શેનું બનેલું છે; output થી પાછળ ચાલીને module શોધવા |
 | 2 | [Architecture](chapters/02-architecture.md) | ચાર layer, ત્રણ contract, "the best part is no part", અને શું જાતે બનાવવું / શું ખરીદવું |
 | 3 | [Team અને integration](chapters/03-team-and-integration.md) | Musk ની hiring રીત, 2018 ના email ના communication નિયમ, pods, અને Twitter નો પાઠ |

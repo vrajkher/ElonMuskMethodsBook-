@@ -40,9 +40,9 @@ Algorithm ([પ્રકરણ 4](04-methodology.md)) ફક્ત process મ�
 
 | "Startup ને આ જોઈએ" | સવાલ | નિર્ણય |
 |---|---|---|
-| Office | કોઈ client office જોવા આવે છે? | ના. પહેલું office = પોતાની CA firm નું એક ટેબલ. |
+| Office | કોઈ client office જોવા આવે છે? | ના. પહેલું office = design partner firm માં એક ટેબલ, જ્યાં કામ થાય છે ત્યાં. |
 | Sales team | કોણ વેચશે? | Founder. પહેલી 20 firms founder જ વેચે, કારણ કે ત્યાંથી જ શીખાય. |
-| Funding | પૈસા શેના માટે? | 3 જણ અને cloud. CA firm ની કમાણી પૂરતી છે, જ્યાં સુધી unit economics સાબિત ન થાય. |
+| Funding | પૈસા શેના માટે? | 3 જણ અને cloud, 12 મહિના. Founders ના પૈસા અને design partners ની fee થી શરૂ; unit economics સાબિત થાય પછી જ બહારના પૈસા. |
 | Mobile app, dashboard, logo | Client ને ખરેખર શું જોઈએ? | Sign થયેલો report, 24 કલાકમાં. App નહીં. |
 | 10 services | પહેલા દિવસે કેટલી? | **એક.** GST 2B reconciliation. |
 
@@ -60,12 +60,17 @@ Algorithm ([પ્રકરણ 4](04-methodology.md)) ફક્ત process મ�
 
 ### 3.1 માળખું
 
-| કંપની | કામ | માલિકી |
-|---|---|---|
-| **CA/CMA firm** | Sign, જવાબદારી, client relationship. AccoTechAI નો પહેલો ગ્રાહક. | ફક્ત CA (ICAI ના નિયમ) |
-| **AccoTechAI Pvt. Ltd.** | Platform: intake, rules engine, AI agents, review console. બીજી firms ને service વેચે. | Founders અને પછી રોકાણકારો |
+**એક જ કંપની: AccoTechAI Pvt. Ltd.** આપણી પોતાની CA firm નથી, અને બનાવવાની પણ નથી. આપણે CA firms ના **back office** છીએ, તેમના હરીફ નથી.
 
-બંને વચ્ચે લેખિત service કરાર, બજાર ભાવે. ICAI ના નિયમ અને professional સલાહ પ્રમાણે ([પ્રકરણ 0](00-if-musk-ran-it.md)).
+| કોણ | કામ |
+|---|---|
+| **AccoTechAI** | Platform + ટીમ: CA/CMA (કર્મચારી), AI engineers, software engineers. Firm નું કામ તૈયાર કરી, તપાસીને 24 કલાકમાં પાછું આપે. |
+| **ગ્રાહક CA firm** | Client, અંતિમ તપાસ, **sign અને જવાબદારી**. |
+| **3–5 design partner firms** | શરૂઆતની volume, data અને feedback; બદલામાં ઓછો ભાવ. આપણું "Starlink" ([પ્રકરણ 0](00-if-musk-ran-it.md)). |
+
+**ફાયદો:** CA firms ને આપણાથી ડર નથી, કારણ કે આપણે તેમના client લેતા નથી. **કિંમત:** પહેલા દિવસથી આપણને બહારના ગ્રાહક જોઈએ; "મફત ગ્રાહક" બને તેવી કોઈ પોતાની firm નથી.
+
+ICAI ના નિયમ, ગુપ્તતા અને outsourcing અંગે કાનૂની સલાહ ([પ્રકરણ 0](00-if-musk-ran-it.md)).
 
 ### 3.2 Product roadmap (Master Plan)
 
@@ -133,8 +138,8 @@ Algorithm ([પ્રકરણ 4](04-methodology.md)) ફક્ત process મ�
 
 ### 3.8 પૈસા
 
-- **શરૂઆત:** CA firm ની કમાણી અને founders ના પોતાના પૈસા.
-- **નિયમ:** ઓછામાં ઓછા **12 મહિનાની રોકડ** હંમેશાં. 2008 માં ખરા Musk ની બંને કંપનીઓ એક સાથે નાદારીની નજીક હતી ([પ્રકરણ 8](08-books-about-musk.md), Vance). આપણે firm ને ક્યારેય AccoTechAI માટે જોખમમાં નહીં મૂકીએ.
+- **શરૂઆત:** Founders ના પૈસા અને design partners ની fee. પાછળ કમાતી CA firm નથી, એટલે રોકડનો નિયમ વધુ કડક.
+- **નિયમ:** ઓછામાં ઓછા **12 મહિનાની રોકડ** હંમેશાં. 2008 માં ખરા Musk ની બંને કંપનીઓ એક સાથે નાદારીની નજીક હતી ([પ્રકરણ 8](08-books-about-musk.md), Vance). 12 મહિનાથી ઓછી રોકડ રહે તો નવી ભરતી અને નવો ખર્ચ તરત બંધ.
 - **બહારના પૈસા ક્યારે:** જ્યારે ત્રણ આંકડા સાબિત થાય: (1) GSTIN દીઠ મિનિટ ≥ 50% ઘટી, (2) gross margin ધન, (3) 10+ paying firms જે 3 મહિનાથી વધુ ટકી. ત્યારે પૈસા **ઝડપ** ખરીદે છે, અનુમાન નહીં.
 
 ### 3.9 Data security અને કાયદો
@@ -160,7 +165,8 @@ Algorithm ([પ્રકરણ 4](04-methodology.md)) ફક્ત process મ�
 | Data leak | પહેલા દિવસથી security; દરેક access નો log |
 | GST portal કે નિયમ બદલાય | Rules engine માં નિયમ test case સાથે; ફેરફાર એક જગ્યાએ |
 | Firms વિશ્વાસ ન કરે | મફત pilot તેમના data પર; CA ની sign યથાવત |
-| ICAI ના નિયમ સાથે ટકરાવ | બે કંપની અલગ; લેખિત કરાર; professional સલાહ |
+| ICAI ના નિયમ સાથે ટકરાવ | AccoTechAI ક્યારેય sign કે attest નહીં; પોતાને CA firm તરીકે રજૂ નહીં; લેખિત ગુપ્તતા કરાર; કાનૂની સલાહ |
+| પહેલા ગ્રાહક ન મળે | 3–5 design partners પહેલાં, code પછી; મફત 24 કલાકનો pilot |
 | Founder થાકે, ટીમ છોડે | Surge ફક્ત deadline સમયે; બાકી ટકાઉ ગતિ |
 
 ### 3.12 સમયરેખા: લક્ષ્ય, વચન નહીં
@@ -169,7 +175,7 @@ Algorithm ([પ્રકરણ 4](04-methodology.md)) ફક્ત process મ�
 
 | ક્યારે | લક્ષ્ય |
 |---|---|
-| દિવસ 90 | પોતાની firm પર live; 3+ paying firms ([પ્રકરણ 7](07-first-90-days.md)) |
+| દિવસ 90 | Design partners પર live; 3+ paying firms ([પ્રકરણ 7](07-first-90-days.md)) |
 | વર્ષ 1 | 50 firms; GST 2B ની મિનિટ ~80% ઓછી; TDS શરૂ |
 | વર્ષ 3 | 1,000 firms; 4 services; ભાવ બજારના ~50% |
 | વર્ષ 10 | India ની દરેક 10 માંથી 1 CA firm platform પર; એક CA ત્રણ CA જેટલું કામ કરે |
