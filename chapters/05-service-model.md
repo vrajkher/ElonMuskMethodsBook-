@@ -22,7 +22,7 @@ August 2006 માં Musk એ Tesla ના blog પર "The Secret Tesla Motors
 
 Musk ના ઢાંચા પર, AccoTechAI માટે:
 
-1. **પોતાની CA firm માટે એક service બનાવો** (GST 2B reconciliation). બજાર ભાવે, પણ 24 કલાકમાં. પોતાનું કામ queue ભરે અને system ને શીખવે.
+1. **3–5 design partner CA firms માટે એક service બનાવો** (GST 2B reconciliation). ઓછા ભાવે, 24 કલાકમાં, બદલામાં data અને feedback. તેમનું કામ queue ભરે અને system ને શીખવે.
 2. **એ જ service બીજી CA firms ને વેચો.** શરૂઆતમાં બજાર ભાવની નજીક, ઝડપ માટે. દરેક firm નો data નવા test cases બને, અને GSTIN દીઠ ખર્ચ ઘટે.
 3. **એ પૈસા અને platform થી બીજી services ઉમેરો** (TDS, bank reconciliation, audit working papers). Intake, queue અને review console ફરી વપરાય; ફક્ત નવા નિયમ.
 4. **ખર્ચ 80% ઘટે ત્યારે ભાવ 50% પર લાવો,** અને એ ભાવે આખા ભારતની નાની firms સુધી પહોંચો.

@@ -53,7 +53,7 @@ Musk એ આ algorithm 2021 માં Starbase ના tour (Everyday Astronaut) 
 
 ## સૂચનો
 
-- **પહેલા પોતે client બનો.** તમારી પોતાની CA firm ના કામ પર system ચલાવો, પછી બીજી firms ને વેચો. SpaceX માટે Starlink જે છે, તે AccoTechAI માટે પોતાની firm છે ([પ્રકરણ 0](00-if-musk-ran-it.md)).
+- **પહેલા design partners સાથે.** 3–5 CA firms સાથે system ચલાવો, તેમના ચાલુ કામ પર, પછી બીજી firms ને વેચો. AccoTechAI ની પોતાની firm નથી, એટલે SpaceX માટે Starlink જે છે, તે AccoTechAI માટે design partners છે ([પ્રકરણ 0](00-if-musk-ran-it.md)).
 - **મુશ્કેલ deadline રાખો**, જેમ કે "30 દિવસમાં પહેલી service live." દબાણથી નકામું કામ આપોઆપ કપાય. પણ Musk ના ઘણા deadline મોડા પડ્યા છે (Model 3 નું 5,000/અઠવાડિયું લગભગ છ મહિના મોડું; Starship ની orbital તારીખ વર્ષો મોડી). એટલે **અંદર** મુશ્કેલ deadline રાખો, પણ **client ને** માપેલા આંકડા પરથી તારીખ આપો.
 
 ## બે વસ્તુ ન લેવી
