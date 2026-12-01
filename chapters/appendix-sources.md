@@ -55,6 +55,23 @@
 | Office માં ઓછામાં ઓછા 40 કલાક (June 2022) | Musk નો email, ઘણી સમાચાર સંસ્થાઓ | ઊંચી |
 | 2018 નું pay package: 2024 માં રદ, 19 Dec 2025 એ ફરી માન્ય; Nov 2025 માં નવું package મંજૂર | Reuters, 19 Dec 2025; TechCrunch | ઊંચી |
 
+## પ્રકરણ 11 ના મુખ્ય દાવા
+
+| દાવો | સ્રોત | વિશ્વસનીયતા |
+|---|---|---|
+| જન્મ, શિક્ષણ, Zip2 ($307M; Musk ને $22M), PayPal ($1.5B; Musk ને $175.8M), Tesla રોકાણ ($6.35M, 2004), SolarCity (~$2B), OpenAI, Neuralink, Boring, Twitter ($44B), xAI, DOGE ની તારીખો, SEC સમાધાન, નાગરિકતા | Wikipedia, "Elon Musk" (Nov 2026), મૂળ સંદર્ભો સાથે | ઊંચી |
+| SpaceX–xAI merger, Feb 2026, ~$1.25T | CNBC, 3 Feb 2026 | ઊંચી |
+| SpaceX IPO, 12 Jun 2026, ~$75B @ $135 | NPR member station, 12 Jun 2026 | ઊંચી |
+| Starlink 13.6M (Q3 2026) | Broadband Breakfast; Fierce Network, Oct 2026 | ઊંચી |
+| Tesla 2025 ડિલિવરી 1,636,129 (−8.6%) | CBT News; WSJ, Jan 2026 | ઊંચી |
+| Musk v. Altman: 18 May 2026 jury ચુકાદો | CNBC; NYT | ઊંચી |
+| $243M Autopilot ચુકાદો માન્ય, 20 Feb 2026 | Reuters; CNBC | ઊંચી |
+| America PAC $261.2M (2024) | FactCheck.org, Sep 2026 | ઊંચી |
+| Neuralink: પહેલું implant Jan 2024; 21 participants Jan 2026; ALS pivotal trial Nov 2026 | Neuralink; Reuters; Wikipedia | ઊંચી |
+| સંપત્તિ: Forbes ~$849.7B (8 Nov 2026); Bloomberg ~$887B (30 Nov 2026) | Forbes (Wikipedia મારફતે); Bloomberg Billionaires Index | ઊંચી (રોજ બદલાય) |
+| Austin robotaxi, June 2025 | સમાચાર અહેવાલ | મધ્યમ |
+| xAI એ X ખરીદ્યું, March 2025 | સમાચાર અહેવાલ | મધ્યમ |
+
 ## પ્રકરણ 8 નાં પુસ્તકો
 
 | પુસ્તક | લેખક | વર્ષ | પ્રકાર |
