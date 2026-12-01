@@ -241,3 +241,7 @@ ICAI ના નિયમ, ગુપ્તતા અને outsourcing અંગ�
 - ICAI data (October 2025, ETCFO એ પહેલાં અહેવાલ આપ્યો): 1,00,138 registered CA firms, જેમાંથી 72,696 sole proprietorships.
 
 > આ આંકડા secondary સ્રોતો મારફતે છે; ઉપયોગ પહેલાં ICAI અને GSTN ના મૂળ દસ્તાવેજથી ચકાસો.
+
+## આગળ
+
+Musk ની કંપની ચલાવવાની આખી શૈલી, જાહેર સ્રોતો સાથે, [પ્રકરણ 10](10-musk-management-style.md) માં છે.

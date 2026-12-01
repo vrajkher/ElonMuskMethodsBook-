@@ -38,6 +38,47 @@
 | DOGE: ચકાસી શકાય તેવા contract દાવામાં 5% થી ઓછી બચત ખરી | 4 | Politico, 12 Aug 2025 | ઊંચી |
 | DOGE: bird flu અને NNSA કર્મચારીઓને પાછા બોલાવ્યા | 0, 4 | Reuters, 21 Feb 2025; NPR, 19 Feb 2025 | ઊંચી |
 
+## પ્રકરણ 10 ના વધારાના દાવા
+
+| દાવો | સ્રોત | વિશ્વસનીયતા |
+|---|---|---|
+| Shotwell: President અને COO, રોજનું સંચાલન; ~22,000 કર્મચારી; SpaceX IPO 12 June 2026 | CNBC, 16 June 2026 | ઊંચી |
+| "The only rules are the ones dictated by the laws of physics. Everything else is a recommendation." અને બીજાં corollaries (hands-on managers, 20% coding, "comradery is dangerous", "confident and wrong", skip-level, attitude માટે ભરતી, "maniacal sense of urgency") | Isaacson, *Elon Musk* (2023); Goodreads પર ટાંકેલો પુસ્તકનો ફકરો | ઊંચી |
+| Musk એ SpaceX ના પહેલા આશરે 3,000 કર્મચારીઓને પોતે મળ્યા | Secondary (Founders podcast, David Senra; biography પર આધારિત) | મધ્યમ |
+| "5 મિનિટના blocks" ની આદત Musk સાથે "seemingly falsely" જોડાઈ | Business Insider, Oct 2021 | ઊંચી (myth તરીકે) |
+| Surge અને "demon mode" | Isaacson (2023), જાહેર summaries મારફતે | મધ્યમ |
+| Colossus 122 દિવસમાં | Musk નો X post, Sept 2024; NPR, 11 Sept 2024 | ઊંચી |
+| Tesla એ April 2024 માં 10% થી વધુ staff અને Supercharger ટીમ કાઢી | Axios, 30 April 2024 | ઊંચી |
+| Tesla નું "Anti-Handbook Handbook" | Business Insider, Feb 2020 | ઊંચી |
+| Tesla નો PR department બંધ (2020); Musk એ નવો PR department નકાર્યો (2021) | Electrek, 6 Oct 2020 અને 28 April 2021 | ઊંચી |
+| Open patents, 12 June 2014 | Tesla blog | ઊંચી |
+| Office માં ઓછામાં ઓછા 40 કલાક (June 2022) | Musk નો email, ઘણી સમાચાર સંસ્થાઓ | ઊંચી |
+| 2018 નું pay package: 2024 માં રદ, 19 Dec 2025 એ ફરી માન્ય; Nov 2025 માં નવું package મંજૂર | Reuters, 19 Dec 2025; TechCrunch | ઊંચી |
+
+## પ્રકરણ 11 ના મુખ્ય દાવા
+
+| દાવો | સ્રોત | વિશ્વસનીયતા |
+|---|---|---|
+| "Reason from first principles rather than by analogy" | Kevin Rose interview (2012); Business Insider (2015) | ઊંચી |
+| "If something is important enough, you should try — even if the probable outcome is failure" | 60 Minutes (2014), GeekWire મારફતે | ઊંચી |
+| Tesla ને "maybe 10% chance of success" | CNBC Make It, 6 Jun 2019 | ઊંચી |
+| "The machine that builds the machine" | Tesla 2016 shareholder meeting (Digital Trends, Electrek) | ઊંચી |
+| "Prototypes are easy, production is hard and achieving positive cash flow is excruciating" | Musk નો X post, May 2023 | ઊંચી |
+| "Technology leadership is not defined by patents..." | Tesla blog, 12 Jun 2014 | ઊંચી |
+| "The most common error of a smart engineer is to optimize a thing that should not exist" | Everyday Astronaut (2021); ઘણી જગ્યાએ ટાંકેલું | ઊંચી |
+| Giga Press: Model Y ના ~70 ભાગ → 1 casting | Battery Day 2020; ઉદ્યોગ અહેવાલ | ઊંચી |
+| "Seek negative feedback, especially from friends" | ઘણાં interviews માં ટાંકેલું | મધ્યમ |
+| Falcon 9 વિકાસ: NASA નો અંદાજ $1.7–4.0B; SpaceX ~$300M; 4–11 ગણો ઓછો | NASA NTRS 20170008895 (2017); NASA NAFCOM (2011) | ઊંચી |
+| Starship: carbon fiber $135/kg (~$200 scrap સાથે) vs steel $3/kg | Popular Mechanics interview (2019) | ઊંચી |
+| Ford અને GM એ Tesla નું NACS અપનાવ્યું (June 2023) | GM newsroom; CNBC; SAE | ઊંચી |
+| Zip2 ($307M), PayPal ($1.5B), SolarCity (~$2B), Twitter (~$44B), xAI (2023), OpenAI (2015–18) | Wikipedia, "Elon Musk" (Nov 2026) | ઊંચી |
+| SpaceX–xAI merger (Feb 2026, ~$1.25T); SpaceX IPO (Jun 2026, ~$75B) | CNBC, 3 Feb 2026; NPR member station, 12 Jun 2026 | ઊંચી |
+| Starlink ~13.6M (Q3 2026) | Broadband Breakfast; Fierce Network | ઊંચી |
+| Tesla 2025 ડિલિવરી 1,636,129 | CBT News; WSJ | ઊંચી |
+| Musk v. Altman, 18 May 2026 | CNBC; NYT | ઊંચી |
+| Neuralink: Jan 2024 implant; 21 participants (Jan 2026); ALS pivotal trial (Nov 2026) | Neuralink; Reuters; Wikipedia | ઊંચી |
+| Austin robotaxi (Jun 2025); xAI એ X ખરીદ્યું (Mar 2025) | સમાચાર અહેવાલ | મધ્યમ |
+
 ## પ્રકરણ 8 નાં પુસ્તકો
 
 | પુસ્તક | લેખક | વર્ષ | પ્રકાર |
