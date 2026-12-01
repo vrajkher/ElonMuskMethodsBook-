@@ -22,6 +22,7 @@
 | 7 | [પહેલા 90 દિવસ](chapters/07-first-90-days.md) | અઠવાડિયે-અઠવાડિયે યોજના, weekly review, શું કાઢવું, અને દિવસ 90 નો નિર્ણય |
 | 8 | [Musk વિશેનાં પુસ્તકો](chapters/08-books-about-musk.md) | Vance, Isaacson, Berger, Higgins, ટીકાત્મક પુસ્તકો, Master Plans અને Musk ની પોતાની ભલામણો; દરેકમાંથી એક પાઠ અને role પ્રમાણે વાંચવાનો ક્રમ |
 | 9 | ["Musk" AccoTechAI શરૂ કરે છે](chapters/09-musk-starts-accotechai.md) | કાલ્પનિક founder memo: કેમ (India ના આંકડા), કેવી રીતે (algorithm કંપની પર), અને આખો business: માળખું, roadmap, વેચાણ, ભાવ, unit economics, team, પૈસા, જોખમ, સમયરેખા |
+| 10 | [Musk ની કંપની ચલાવવાની શૈલી](chapters/10-musk-management-style.md) | જાહેર સ્રોતો પરથી 16 ભાગ: mission, CEO-engineer + operator, surge, deadlines, ભરતી અને છટણી, communication, નિર્ણય, ખર્ચ, PR, patents, office, પગાર, ઘણી કંપનીઓ; AccoTechAI નું operating manual અને લો/બદલો/ટાળો scorecard |
 | — | [સ્રોત પરિશિષ્ટ](chapters/appendix-sources.md) | Musk વિશેનો દરેક દાવો, તેનો સ્રોત અને વિશ્વસનીયતા |
 
 ## એક લીટીમાં સાર

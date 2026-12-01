@@ -38,6 +38,21 @@
 | DOGE: ચકાસી શકાય તેવા contract દાવામાં 5% થી ઓછી બચત ખરી | 4 | Politico, 12 Aug 2025 | ઊંચી |
 | DOGE: bird flu અને NNSA કર્મચારીઓને પાછા બોલાવ્યા | 0, 4 | Reuters, 21 Feb 2025; NPR, 19 Feb 2025 | ઊંચી |
 
+## પ્રકરણ 10 ના વધારાના દાવા
+
+| દાવો | સ્રોત | વિશ્વસનીયતા |
+|---|---|---|
+| Shotwell: President અને COO, રોજનું સંચાલન; ~22,000 કર્મચારી; SpaceX IPO 12 June 2026 | CNBC, 16 June 2026 | ઊંચી |
+| "Physics is the law, everything else is a recommendation" | ઘણી જગ્યાએ ટાંકેલું | મધ્યમ |
+| Surge અને "demon mode" | Isaacson (2023), જાહેર summaries મારફતે | મધ્યમ |
+| Colossus 122 દિવસમાં | Musk નો X post, Sept 2024; NPR, 11 Sept 2024 | ઊંચી |
+| Tesla એ April 2024 માં 10% થી વધુ staff અને Supercharger ટીમ કાઢી | Axios, 30 April 2024 | ઊંચી |
+| Tesla નું "Anti-Handbook Handbook" | Business Insider, Feb 2020 | ઊંચી |
+| Tesla નો PR department બંધ (2020); Musk એ નવો PR department નકાર્યો (2021) | Electrek, 6 Oct 2020 અને 28 April 2021 | ઊંચી |
+| Open patents, 12 June 2014 | Tesla blog | ઊંચી |
+| Office માં ઓછામાં ઓછા 40 કલાક (June 2022) | Musk નો email, ઘણી સમાચાર સંસ્થાઓ | ઊંચી |
+| 2018 નું pay package: 2024 માં રદ, 19 Dec 2025 એ ફરી માન્ય; Nov 2025 માં નવું package મંજૂર | Reuters, 19 Dec 2025; TechCrunch | ઊંચી |
+
 ## પ્રકરણ 8 નાં પુસ્તકો
 
 | પુસ્તક | લેખક | વર્ષ | પ્રકાર |
