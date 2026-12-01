@@ -23,7 +23,7 @@
 | 8 | [Musk વિશેનાં પુસ્તકો](chapters/08-books-about-musk.md) | Vance, Isaacson, Berger, Higgins, ટીકાત્મક પુસ્તકો, Master Plans અને Musk ની પોતાની ભલામણો; દરેકમાંથી એક પાઠ અને role પ્રમાણે વાંચવાનો ક્રમ |
 | 9 | ["Musk" AccoTechAI શરૂ કરે છે](chapters/09-musk-starts-accotechai.md) | કાલ્પનિક founder memo: કેમ (India ના આંકડા), કેવી રીતે (algorithm કંપની પર), અને આખો business: માળખું, roadmap, વેચાણ, ભાવ, unit economics, team, પૈસા, જોખમ, સમયરેખા |
 | 10 | [Musk ની કંપની ચલાવવાની શૈલી](chapters/10-musk-management-style.md) | જાહેર સ્રોતો પરથી 16 ભાગ: mission, CEO-engineer + operator, surge, deadlines, ભરતી અને છટણી, communication, નિર્ણય, ખર્ચ, PR, patents, office, પગાર, ઘણી કંપનીઓ; AccoTechAI નું operating manual અને લો/બદલો/ટાળો scorecard |
-| 11 | [Elon Musk: સંપૂર્ણ profile](chapters/11-elon-musk-full-profile.md) | જીવન, દરેક કંપની (Zip2 થી SpaceX–xAI સુધી), વચન vs પરિણામ, DOGE, રાજકારણ, વિવાદો અને કેસ, સંપત્તિ, 1971–2026 ની સમયરેખા, અને AccoTechAI માટે 12 પાઠ |
+| 11 | [Musk કંપની કેવી રીતે અને કેમ ચલાવે છે](chapters/11-how-musk-runs-companies.md) | વિચારવાના 12 models (Musk ના શબ્દો સાથે), દરેક કંપનીમાં સમસ્યા-નિર્ણય-તર્ક-પરિણામ, પદ્ધતિ ક્યારે કામ કરે અને ક્યારે નહીં, અને AccoTechAI માટે checklist અને 12 પાઠ |
 | — | [સ્રોત પરિશિષ્ટ](chapters/appendix-sources.md) | Musk વિશેનો દરેક દાવો, તેનો સ્રોત અને વિશ્વસનીયતા |
 
 ## એક લીટીમાં સાર

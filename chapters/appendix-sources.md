@@ -59,18 +59,25 @@
 
 | દાવો | સ્રોત | વિશ્વસનીયતા |
 |---|---|---|
-| જન્મ, શિક્ષણ, Zip2 ($307M; Musk ને $22M), PayPal ($1.5B; Musk ને $175.8M), Tesla રોકાણ ($6.35M, 2004), SolarCity (~$2B), OpenAI, Neuralink, Boring, Twitter ($44B), xAI, DOGE ની તારીખો, SEC સમાધાન, નાગરિકતા | Wikipedia, "Elon Musk" (Nov 2026), મૂળ સંદર્ભો સાથે | ઊંચી |
-| SpaceX–xAI merger, Feb 2026, ~$1.25T | CNBC, 3 Feb 2026 | ઊંચી |
-| SpaceX IPO, 12 Jun 2026, ~$75B @ $135 | NPR member station, 12 Jun 2026 | ઊંચી |
-| Starlink 13.6M (Q3 2026) | Broadband Breakfast; Fierce Network, Oct 2026 | ઊંચી |
-| Tesla 2025 ડિલિવરી 1,636,129 (−8.6%) | CBT News; WSJ, Jan 2026 | ઊંચી |
-| Musk v. Altman: 18 May 2026 jury ચુકાદો | CNBC; NYT | ઊંચી |
-| $243M Autopilot ચુકાદો માન્ય, 20 Feb 2026 | Reuters; CNBC | ઊંચી |
-| America PAC $261.2M (2024) | FactCheck.org, Sep 2026 | ઊંચી |
-| Neuralink: પહેલું implant Jan 2024; 21 participants Jan 2026; ALS pivotal trial Nov 2026 | Neuralink; Reuters; Wikipedia | ઊંચી |
-| સંપત્તિ: Forbes ~$849.7B (8 Nov 2026); Bloomberg ~$887B (30 Nov 2026) | Forbes (Wikipedia મારફતે); Bloomberg Billionaires Index | ઊંચી (રોજ બદલાય) |
-| Austin robotaxi, June 2025 | સમાચાર અહેવાલ | મધ્યમ |
-| xAI એ X ખરીદ્યું, March 2025 | સમાચાર અહેવાલ | મધ્યમ |
+| "Reason from first principles rather than by analogy" | Kevin Rose interview (2012); Business Insider (2015) | ઊંચી |
+| "If something is important enough, you should try — even if the probable outcome is failure" | 60 Minutes (2014), GeekWire મારફતે | ઊંચી |
+| Tesla ને "maybe 10% chance of success" | CNBC Make It, 6 Jun 2019 | ઊંચી |
+| "The machine that builds the machine" | Tesla 2016 shareholder meeting (Digital Trends, Electrek) | ઊંચી |
+| "Prototypes are easy, production is hard and achieving positive cash flow is excruciating" | Musk નો X post, May 2023 | ઊંચી |
+| "Technology leadership is not defined by patents..." | Tesla blog, 12 Jun 2014 | ઊંચી |
+| "The most common error of a smart engineer is to optimize a thing that should not exist" | Everyday Astronaut (2021); ઘણી જગ્યાએ ટાંકેલું | ઊંચી |
+| Giga Press: Model Y ના ~70 ભાગ → 1 casting | Battery Day 2020; ઉદ્યોગ અહેવાલ | ઊંચી |
+| "Seek negative feedback, especially from friends" | ઘણાં interviews માં ટાંકેલું | મધ્યમ |
+| Falcon 9 વિકાસ: NASA નો અંદાજ $1.7–4.0B; SpaceX ~$300M; 4–11 ગણો ઓછો | NASA NTRS 20170008895 (2017); NASA NAFCOM (2011) | ઊંચી |
+| Starship: carbon fiber $135/kg (~$200 scrap સાથે) vs steel $3/kg | Popular Mechanics interview (2019) | ઊંચી |
+| Ford અને GM એ Tesla નું NACS અપનાવ્યું (June 2023) | GM newsroom; CNBC; SAE | ઊંચી |
+| Zip2 ($307M), PayPal ($1.5B), SolarCity (~$2B), Twitter (~$44B), xAI (2023), OpenAI (2015–18) | Wikipedia, "Elon Musk" (Nov 2026) | ઊંચી |
+| SpaceX–xAI merger (Feb 2026, ~$1.25T); SpaceX IPO (Jun 2026, ~$75B) | CNBC, 3 Feb 2026; NPR member station, 12 Jun 2026 | ઊંચી |
+| Starlink ~13.6M (Q3 2026) | Broadband Breakfast; Fierce Network | ઊંચી |
+| Tesla 2025 ડિલિવરી 1,636,129 | CBT News; WSJ | ઊંચી |
+| Musk v. Altman, 18 May 2026 | CNBC; NYT | ઊંચી |
+| Neuralink: Jan 2024 implant; 21 participants (Jan 2026); ALS pivotal trial (Nov 2026) | Neuralink; Reuters; Wikipedia | ઊંચી |
+| Austin robotaxi (Jun 2025); xAI એ X ખરીદ્યું (Mar 2025) | સમાચાર અહેવાલ | મધ્યમ |
 
 ## પ્રકરણ 8 નાં પુસ્તકો
 
