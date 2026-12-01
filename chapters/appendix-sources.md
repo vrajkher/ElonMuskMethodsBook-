@@ -43,7 +43,9 @@
 | દાવો | સ્રોત | વિશ્વસનીયતા |
 |---|---|---|
 | Shotwell: President અને COO, રોજનું સંચાલન; ~22,000 કર્મચારી; SpaceX IPO 12 June 2026 | CNBC, 16 June 2026 | ઊંચી |
-| "Physics is the law, everything else is a recommendation" | ઘણી જગ્યાએ ટાંકેલું | મધ્યમ |
+| "The only rules are the ones dictated by the laws of physics. Everything else is a recommendation." અને બીજાં corollaries (hands-on managers, 20% coding, "comradery is dangerous", "confident and wrong", skip-level, attitude માટે ભરતી, "maniacal sense of urgency") | Isaacson, *Elon Musk* (2023); Goodreads પર ટાંકેલો પુસ્તકનો ફકરો | ઊંચી |
+| Musk એ SpaceX ના પહેલા આશરે 3,000 કર્મચારીઓને પોતે મળ્યા | Secondary (Founders podcast, David Senra; biography પર આધારિત) | મધ્યમ |
+| "5 મિનિટના blocks" ની આદત Musk સાથે "seemingly falsely" જોડાઈ | Business Insider, Oct 2021 | ઊંચી (myth તરીકે) |
 | Surge અને "demon mode" | Isaacson (2023), જાહેર summaries મારફતે | મધ્યમ |
 | Colossus 122 દિવસમાં | Musk નો X post, Sept 2024; NPR, 11 Sept 2024 | ઊંચી |
 | Tesla એ April 2024 માં 10% થી વધુ staff અને Supercharger ટીમ કાઢી | Axios, 30 April 2024 | ઊંચી |
